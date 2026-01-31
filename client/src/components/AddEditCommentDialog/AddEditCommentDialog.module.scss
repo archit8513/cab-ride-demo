@@ -1,0 +1,26 @@
+@import "../../assets/css/all_css.scss";
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  video,
+  img {
+    max-height: 450px;
+    max-width: 500px;
+  }
+
+  .commentList {
+    overflow-y: auto;
+    max-height: 300px;
+    .commentBox {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 10px;
+
+      .commentDetails {
+        margin-left: 15px;
+      }
+    }
+  }
+}

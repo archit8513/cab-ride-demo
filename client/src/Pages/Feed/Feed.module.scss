@@ -1,0 +1,33 @@
+@import "../../assets/css/all_css.scss";
+
+.addPostBtn {
+  display: flex;
+
+  width: 100%;
+  justify-content: end;
+
+  svg {
+    margin: 5px;
+  }
+
+  > .primaryButton {
+    margin: 10px;
+  }
+}
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 10px 10px 0px 10px;
+  .mediaCard {
+    max-width: 345px;
+    margin: 10px;
+    .mediaContainer {
+      height: 200px;
+      width: 250px;
+    }
+  }
+}
+
+.primaryLike {
+  color: $primary;
+}

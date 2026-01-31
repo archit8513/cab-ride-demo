@@ -1,0 +1,49 @@
+@import "../../assets/css/all_css.scss";
+
+.myLocationIcon {
+  cursor: pointer;
+  background-color: $white;
+  color: $black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 6px;
+
+  z-index: 10;
+  position: absolute;
+  top: 85px;
+  right: 15px;
+
+  &:hover {
+    background-color: $white-dark;
+  }
+}
+
+.mapLayers {
+  cursor: pointer;
+  background-color: $white;
+  color: $black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 6px;
+
+  z-index: 10;
+  position: absolute;
+  top: 125px;
+  right: 15px;
+
+  &:hover {
+    background-color: $white-dark;
+  }
+}
+
+.searchLocation {
+  position: absolute;
+  z-index: 10;
+  overflow: hidden;
+  background-color: $white;
+  top: 80px;
+  min-width: 400px;
+  right: 100px;
+}

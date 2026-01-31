@@ -1,0 +1,377 @@
+{
+  "stations": [
+    {
+      "id": "4a48",
+      "name": "Station 1",
+      "location": {
+        "lat": 23.135655,
+        "lng": 72.542714
+      }
+    },
+    {
+      "id": "71a0",
+      "name": "Station 2",
+      "location": {
+        "lat": 23.098324,
+        "lng": 72.53182
+      }
+    },
+    {
+      "id": "9541",
+      "name": "Station 3C",
+      "location": {
+        "lat": 23.049735,
+        "lng": 72.517518
+      }
+    },
+    {
+      "id": "ea55",
+      "name": "Station 4",
+      "location": {
+        "lat": 23.007868,
+        "lng": 72.501576
+      }
+    },
+    {
+      "id": "2b59",
+      "name": "Station 5",
+      "location": {
+        "lat": 22.987282,
+        "lng": 72.495061
+      }
+    },
+    {
+      "id": "a8c8",
+      "name": "Station 6",
+      "location": {
+        "lat": 23.034745,
+        "lng": 72.56877
+      }
+    },
+    {
+      "id": "36cb",
+      "name": "Station 7",
+      "location": {
+        "lat": 23.039809,
+        "lng": 72.554399
+      }
+    },
+    {
+      "id": "aa9d",
+      "name": "Station 8",
+      "location": {
+        "lat": 23.050308,
+        "lng": 72.499361
+      }
+    },
+    {
+      "id": "8873",
+      "name": "Station 9",
+      "location": {
+        "lat": 23.053027,
+        "lng": 72.480357
+      }
+    }
+  ],
+  "bus": [
+    {
+      "id": "a107",
+      "busName": "BUS 1",
+      "busCode": "1U",
+      "frequency": "10",
+      "stations": [
+        {
+          "station": {
+            "id": "4a48",
+            "name": "Station 1",
+            "location": {
+              "lat": 23.135655,
+              "lng": 72.542714
+            }
+          },
+          "order": 1
+        },
+        {
+          "station": {
+            "id": "71a0",
+            "name": "Station 2",
+            "location": {
+              "lat": 23.098324,
+              "lng": 72.53182
+            }
+          },
+          "order": 2
+        },
+        {
+          "station": {
+            "id": "9541",
+            "name": "Station 3C",
+            "location": {
+              "lat": 23.049735,
+              "lng": 72.517518
+            }
+          },
+          "order": 3
+        },
+        {
+          "station": {
+            "id": "ea55",
+            "name": "Station 4",
+            "location": {
+              "lat": 23.007868,
+              "lng": 72.501576
+            }
+          },
+          "order": 4
+        },
+        {
+          "station": {
+            "id": "2b59",
+            "name": "Station 5",
+            "location": {
+              "lat": 22.987282,
+              "lng": 72.495061
+            }
+          },
+          "order": 5
+        }
+      ]
+    },
+    {
+      "id": "9bc0",
+      "busName": "BUS 2",
+      "busCode": "2U",
+      "frequency": "10",
+      "stations": [
+        {
+          "station": {
+            "id": "a8c8",
+            "name": "Station 6",
+            "location": {
+              "lat": 23.034745,
+              "lng": 72.56877
+            }
+          },
+          "order": 1
+        },
+        {
+          "station": {
+            "id": "36cb",
+            "name": "Station 7",
+            "location": {
+              "lat": 23.039809,
+              "lng": 72.554399
+            }
+          },
+          "order": 2
+        },
+        {
+          "station": {
+            "id": "9541",
+            "name": "Station 3C",
+            "location": {
+              "lat": 23.049735,
+              "lng": 72.517518
+            }
+          },
+          "order": 3
+        },
+        {
+          "station": {
+            "id": "aa9d",
+            "name": "Station 8",
+            "location": {
+              "lat": 23.050308,
+              "lng": 72.499361
+            }
+          },
+          "order": 4
+        },
+        {
+          "station": {
+            "id": "8873",
+            "name": "Station 9",
+            "location": {
+              "lat": 23.053027,
+              "lng": 72.480357
+            }
+          },
+          "order": 5
+        }
+      ]
+    },
+    {
+      "id": "30cd",
+      "busName": "BUS 3",
+      "busCode": "1D",
+      "frequency": "9",
+      "stations": [
+        {
+          "station": {
+            "id": "2b59",
+            "name": "Station 5",
+            "location": {
+              "lat": 22.987282,
+              "lng": 72.495061
+            }
+          },
+          "order": 1
+        },
+        {
+          "station": {
+            "id": "ea55",
+            "name": "Station 4",
+            "location": {
+              "lat": 23.007868,
+              "lng": 72.501576
+            }
+          },
+          "order": 2
+        },
+        {
+          "station": {
+            "id": "9541",
+            "name": "Station 3C",
+            "location": {
+              "lat": 23.049735,
+              "lng": 72.517518
+            }
+          },
+          "order": 3
+        },
+        {
+          "station": {
+            "id": "71a0",
+            "name": "Station 2",
+            "location": {
+              "lat": 23.098324,
+              "lng": 72.53182
+            }
+          },
+          "order": 4
+        },
+        {
+          "station": {
+            "id": "4a48",
+            "name": "Station 1",
+            "location": {
+              "lat": 23.135655,
+              "lng": 72.542714
+            }
+          },
+          "order": 5
+        }
+      ]
+    },
+    {
+      "id": "7700",
+      "busName": "BUS 4",
+      "busCode": "2D",
+      "frequency": "7",
+      "stations": [
+        {
+          "station": {
+            "id": "8873",
+            "name": "Station 9",
+            "location": {
+              "lat": 23.053027,
+              "lng": 72.480357
+            }
+          },
+          "order": 1
+        },
+        {
+          "station": {
+            "id": "aa9d",
+            "name": "Station 8",
+            "location": {
+              "lat": 23.050308,
+              "lng": 72.499361
+            }
+          },
+          "order": 2
+        },
+        {
+          "station": {
+            "id": "9541",
+            "name": "Station 3C",
+            "location": {
+              "lat": 23.049735,
+              "lng": 72.517518
+            }
+          },
+          "order": 3
+        },
+        {
+          "station": {
+            "id": "36cb",
+            "name": "Station 7",
+            "location": {
+              "lat": 23.039809,
+              "lng": 72.554399
+            }
+          },
+          "order": 4
+        },
+        {
+          "station": {
+            "id": "a8c8",
+            "name": "Station 6",
+            "location": {
+              "lat": 23.034745,
+              "lng": 72.56877
+            }
+          },
+          "order": 5
+        }
+      ]
+    },
+    {
+      "id": "72ae",
+      "busName": "BUS 5",
+      "busCode": "10U",
+      "frequency": "2",
+      "stations": [
+        {
+          "station": {
+            "id": "4a48",
+            "name": "Station 1",
+            "location": {
+              "lat": 23.135655,
+              "lng": 72.542714
+            }
+          },
+          "order": 1
+        },
+        {
+          "station": {
+            "id": "71a0",
+            "name": "Station 2",
+            "location": {
+              "lat": 23.098324,
+              "lng": 72.53182
+            }
+          },
+          "order": 2
+        },
+        {
+          "station": {
+            "id": "9541",
+            "name": "Station 3C",
+            "location": {
+              "lat": 23.049735,
+              "lng": 72.517518
+            }
+          },
+          "order": 3
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "1",
+      "name": "hello"
+    }
+  ]
+}

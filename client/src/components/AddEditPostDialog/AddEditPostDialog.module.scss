@@ -1,0 +1,12 @@
+@import "../../assets/css/all_css.scss";
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  video,
+  img {
+    max-height: 500px;
+    max-width: 500px;
+  }
+}
